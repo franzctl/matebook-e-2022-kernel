@@ -30,7 +30,7 @@ jobs:
         run: |
           apt-get update
           apt-get install -y --no-install-recommends \
-            build-essential bc bison flex libssl-dev openssl libelf-dev cpio kmod rpm rsync \
+            build-essential bc bison flex libssl-dev openssl libelf-dev cpio kmod rpm rsync zstd \
             wget xz-utils gnupg dirmngr ca-certificates python3 git
 
       - name: Code holen
