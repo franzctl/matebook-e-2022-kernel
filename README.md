@@ -68,7 +68,7 @@ Das RPM vom ersten Bau ging bei der Neuinstallation meines Laptops verloren. Sta
 
 - Quellcode von kernel.org laden und die Signatur prüfen. Die Fingerabdrücke von Greg Kroah-Hartman und Linus Torvalds stehen fest im Workflow.
 - Die Konfiguration aus [`config/config-6.1.4`](config/config-6.1.4) übernehmen, die Änderungen von oben anwenden und prüfen, ob sie wirklich gelten
-- In derselben Umgebung bauen wie beim ersten Mal: Debian 13 mit GCC 14
+- In Debian 12 mit GCC 12 bauen. Debian 13 ging nicht: Sein neueres rpm wechselt beim Paketieren in einen Unterordner, damit kommt das Paketskript von 6.1.4 nicht klar.
 - Prüfen, dass im fertigen RPM keine xz-komprimierten Module stecken und der Grafiktreiber dabei ist
 
 Eine Abweichung vom Bau von Hand: Die Debug-Informationen sind aus, sonst reicht der Speicherplatz auf GitHub nicht. Für den Betrieb spielen sie keine Rolle.

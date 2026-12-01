@@ -23,8 +23,10 @@ jobs:
   bauen:
     runs-on: ubuntu-latest
     timeout-minutes: 330
-    # Dieselbe Umgebung wie beim ersten Bau: Debian 13 mit GCC 14
-    container: debian:trixie
+    # Debian 12: Das rpm in Debian 13 (ab 4.20) wechselt beim Paketieren in einen
+    # Unterordner, damit kommt das Paketskript von 6.1.4 nicht klar.
+    # GCC 12 stammt außerdem aus derselben Zeit wie der Kernel.
+    container: debian:bookworm
     steps:
       - name: Werkzeuge installieren
         run: |
